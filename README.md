@@ -1,0 +1,2 @@
+# GitLatihan
+Git Untuk Latihan 
